@@ -63,11 +63,11 @@ Technically demanding challenge? Let's do it together.</sub></p>
 <!--START_SECTION:waka-->
 
 ```txt
-Other             10 hrs 43 mins        ███████████████████░░░░░░   76.25 %
-Markdown          42 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.02 %
-Gherkin           37 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 %
-JSON              23 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.80 %
-Python            20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.47 %
+Other             11 hrs 13 mins        ████████████████████▒░░░░   81.67 %
+Markdown          34 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 %
+Python            20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.52 %
+JavaScript        19 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
+Java Properties   16 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.98 %
 ```
 
 <!--END_SECTION:waka-->
