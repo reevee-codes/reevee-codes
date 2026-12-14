@@ -1,7 +1,6 @@
 ##### Software Engineer | AI & Automation Engineer | Test Automation Architect
 ###### 📩Contact: https://mwyrzykowska.dev
 ---
-
 ###### Weekly development breakdown  
 
 <!--START_SECTION:waka-->
