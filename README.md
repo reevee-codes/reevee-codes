@@ -1,4 +1,4 @@
-##### Software Engineer | AI & Automation Engineer | Test Automation Architect
+##### Software Engineer | SDET | AI & Automation Engineer | Test Automation Architect
 ###### 📩Contact: https://mwyrzykowska.dev
 ---
 ###### Weekly development breakdown  
